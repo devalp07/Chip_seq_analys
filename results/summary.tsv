@@ -1,0 +1,9 @@
+MOTIF_INDEX	MOTIF_SOURCE	MOTIF_ID	ALT_ID	CONSENSUS	WIDTH	SITES	E-VALUE	E-VALUE_SOURCE	MOST_SIMILAR_MOTIF_SOURCE	MOST_SIMILAR_MOTIF	URL
+1	MEME	GAAANYGAAAC	MEME-1	GAAANYGAAAC	11	663	9.4e-1003	MEME	db/motif_databases/JASPAR/JASPAR2026_CORE_vertebrates_non-redundant.meme	MA0517.2 (STAT1::STAT2)	https://jaspar2026.elixir.no/matrix/MA0517.2
+2	MEME	TTATGGGCTGACCCC	MEME-2	TTATGGGCTGACCCC	15	34	5.3e-096	MEME	db/motif_databases/JASPAR/JASPAR2026_CORE_vertebrates_non-redundant.meme	MA0596.1 (SREBF2)	https://jaspar2026.elixir.no/matrix/MA0596.1
+3	MEME	RGCGGGGAAGGSGRC	MEME-3	RGCGGGGAAGGSGRC	15	85	2.4e-058	MEME	db/motif_databases/JASPAR/JASPAR2026_CORE_vertebrates_non-redundant.meme	MA1653.2 (ZNF148)	https://jaspar2026.elixir.no/matrix/MA1653.2
+4	STREME	1-AGTTTCRNTTTCC	STREME-1	AGTTTCRNTTTCC	13	551	6.6e-013	STREME	db/motif_databases/JASPAR/JASPAR2026_CORE_vertebrates_non-redundant.meme	MA0517.2 (STAT1::STAT2)	https://jaspar2026.elixir.no/matrix/MA0517.2
+
+# MEME-ChIP (Motif Analysis of Large Nucleotide Datasets): Version 5.5.9 released on Fri Nov 21 15:33:51 2025 -0800
+# The format of this file is described at https://meme-suite.org/meme//doc/meme-chip-output-format.html
+# meme-chip -oc . -time 240 -ccut 100 -dna -order 2 -minw 6 -maxw 15 -db db/motif_databases/JASPAR/JASPAR2026_CORE_vertebrates_non-redundant.meme -db db/motif_databases/EUKARYOTE/jolma2013.meme -db db/motif_databases/MOUSE/uniprobe_mouse.meme -meme-mod zoops -meme-nmotifs 3 -meme-searchsize 100000 -streme-pvt 0.05 -streme-align center -streme-totallength 4000000 -centrimo-score 5.0 -centrimo-ethresh 10.0 sequences.fa

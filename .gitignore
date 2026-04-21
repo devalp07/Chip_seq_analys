@@ -1,0 +1,5 @@
+*.bam
+*.sam
+*.fastq
+*.gz
+*.bt2
